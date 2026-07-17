@@ -1,8 +1,8 @@
 Dependencies for Project 'STMtermend', Target 'STMtermend': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
 F (startup_stm32f103xb.s)(0x6A4BBB94)(--cpu Cortex-M3 -g --apcs=interwork -I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 543" --pd "STM32F10X_MD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xb.lst --xref -o stmtermend\startup_stm32f103xb.o --depend stmtermend\startup_stm32f103xb.d)
-F (../Core/Src/main.c)(0x6A4BC0B2)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\main.o --omf_browse stmtermend\main.crf --depend stmtermend\main.d)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+F (../Core/Src/main.c)(0x6A599A30)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\main.o --omf_browse stmtermend\main.crf --depend stmtermend\main.d)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
@@ -32,14 +32,14 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_usart.h)(0x69ED5F26)
 I (../Core/Inc/gpio.h)(0x6A4BBB92)
-I (../Core/Inc/onewire.h)(0x6A4BBDDF)
-I (../Core/Inc/ld2450.h)(0x6A4BBDA9)
-I (../Core/Inc/ir_nec.h)(0x6A4BBDB9)
+I (../Core/Inc/onewire.h)(0x6A599AA5)
+I (../Core/Inc/ld2450.h)(0x6A599A9E)
+I (../Core/Inc/ir_nec.h)(0x6A599A98)
 I (C:\Users\Nowhere567\AppData\Local\Keil_v5\ARM\ARMCC\include\math.h)(0x5E8E3CC2)
 I (C:\Users\Nowhere567\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
-F (../Core/Src/gpio.c)(0x6A4BBF9B)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\gpio.o --omf_browse stmtermend\gpio.crf --depend stmtermend\gpio.d)
+F (../Core/Src/gpio.c)(0x6A599AB4)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\gpio.o --omf_browse stmtermend\gpio.crf --depend stmtermend\gpio.d)
 I (../Core/Inc/gpio.h)(0x6A4BBB92)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
@@ -68,9 +68,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_usart.h)(0x69ED5F26)
-F (../Core/Src/onewire.c)(0x6A4BBEFB)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\onewire.o --omf_browse stmtermend\onewire.crf --depend stmtermend\onewire.d)
-I (../Core/Inc/onewire.h)(0x6A4BBDDF)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+F (../Core/Src/onewire.c)(0x6A599A84)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\onewire.o --omf_browse stmtermend\onewire.crf --depend stmtermend\onewire.d)
+I (../Core/Inc/onewire.h)(0x6A599AA5)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
@@ -99,9 +99,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_usart.h)(0x69ED5F26)
-F (../Core/Src/ld2450.c)(0x6A4BBF2E)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\ld2450.o --omf_browse stmtermend\ld2450.crf --depend stmtermend\ld2450.d)
-I (../Core/Inc/ld2450.h)(0x6A4BBDA9)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+F (../Core/Src/ld2450.c)(0x6A599A6B)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\ld2450.o --omf_browse stmtermend\ld2450.crf --depend stmtermend\ld2450.d)
+I (../Core/Inc/ld2450.h)(0x6A599A9E)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
@@ -131,9 +131,9 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_usart.h)(0x69ED5F26)
 I (C:\Users\Nowhere567\AppData\Local\Keil_v5\ARM\ARMCC\include\math.h)(0x5E8E3CC2)
-F (../Core/Src/ir_nec.c)(0x6A4BBE86)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\ir_nec.o --omf_browse stmtermend\ir_nec.crf --depend stmtermend\ir_nec.d)
-I (../Core/Inc/ir_nec.h)(0x6A4BBDB9)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+F (../Core/Src/ir_nec.c)(0x6A599A48)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\ir_nec.o --omf_browse stmtermend\ir_nec.crf --depend stmtermend\ir_nec.d)
+I (../Core/Inc/ir_nec.h)(0x6A599A98)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
@@ -163,7 +163,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_usart.h)(0x69ED5F26)
 F (../Core/Src/stm32f1xx_it.c)(0x6A4BBB92)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\stm32f1xx_it.o --omf_browse stmtermend\stm32f1xx_it.crf --depend stmtermend\stm32f1xx_it.d)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
@@ -194,7 +194,7 @@ I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x69ED5F26)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_usart.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_it.h)(0x6A4BBB92)
 F (../Core/Src/stm32f1xx_hal_msp.c)(0x6A4BBB92)(--c99 --gnu -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_STMtermend-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Users\Nowhere567\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o stmtermend\stm32f1xx_hal_msp.o --omf_browse stmtermend\stm32f1xx_hal_msp.crf --depend stmtermend\stm32f1xx_hal_msp.d)
-I (../Core/Inc/main.h)(0x6A4BBF97)
+I (../Core/Inc/main.h)(0x6A599A93)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x69ED5F26)
 I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A4BBD5D)
 I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x69ED5F26)
